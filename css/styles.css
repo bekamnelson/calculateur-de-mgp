@@ -1,0 +1,125 @@
+   :root {
+            --primary: #0f172a;
+            --accent: #3b82f6; /* Le bleu de la barre */
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --text: #334155;
+        }
+body {
+    /* Ajoute des marges automatiques pour éviter l'encoche et la barre Home */
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+}
+/* Formulaire d'ajout */
+        .add-zone {
+            background: #e2e8f0;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .add-zone input {
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 120px;
+        }
+        .btn-add {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+.btn-remove {
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            font-size: 12px;
+            cursor: pointer;
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+.footer-results {
+    /* Pour que le footer ne soit pas collé sur la barre de balayage iPhone */
+    padding-bottom: calc(15px + env(safe-area-inset-bottom));
+}
+        body { 
+            font-family: -apple-system, system-ui, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 10px;
+            color: var(--text);
+            padding-bottom: 120px; /* Espace pour le footer fixe */
+        }
+
+        .header { text-align: center; padding: 15px 0; }
+        h1 { font-size: 1.3rem; margin: 0; color: var(--primary); }
+        .sub { font-size: 0.8rem; color: #64748b; }
+
+        .course-card {
+            background: var(--card);
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            /* AJOUT DE LA BARRE BLEUE ICI */
+            border-left: 5px solid var(--accent);
+        }
+
+        .info { flex: 1; padding-left: 5px; }
+        .name { font-weight: bold; font-size: 0.9rem; display: block; }
+        .details { font-size: 0.75rem; color: #94a3b8; }
+
+        .input-box { width: 70px; }
+        input {
+            width: 100%;
+            padding: 8px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-size: 1rem;
+            text-align: center;
+            outline: none;
+            -webkit-appearance: none;
+        }
+        input:focus { border-color: var(--accent); }
+
+        /* Footer fixe avec les deux scores */
+        .footer-results {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-radius: 20px 20px 0 0;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+
+        .res-item { text-align: center; }
+        .label { font-size: 0.65rem; text-transform: uppercase; opacity: 0.8; display: block; margin-bottom: 2px;}
+        .val { font-size: 1.4rem; font-weight: 800; display: block; }
+        .val-moy { color: #60a5fa; }

@@ -1,0 +1,20 @@
+# Ignorer les modules Node
+node_modules/
+
+# Ignorer les fichiers de compilation Android
+android/
+.gradle/
+build/
+*.apk
+
+# Ignorer les fichiers système
+.DS_Store
+Thumbs.db
+
+# GARDER uniquement ton code
+!index.html
+!js/
+!css/
+!assets/
+!capacitor.config.json
+!package.json

@@ -1,0 +1,16 @@
+{
+  "appId": "com.example.app",
+  "appName": "mgp",
+  "webDir": "dist",
+  "android": {
+    "screenOrientation": "landscape",
+    "allowMixedContent": true,
+    "immersiveMode": true
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "overlay": true
+    }
+  }
+}

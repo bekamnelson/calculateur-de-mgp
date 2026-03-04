@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculateur MGP & Moyenne</title>
+   <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Calculateur de Notes</h1>
+    <div class="sub"><p>Dévoilez votre potentiel.</p></div>
+</div>
+<div class="add-zone">
+    <input type="text" id="new-name" placeholder="Nom de l'UE">
+    <input type="number" id="new-credit" placeholder="Crédit" style="width: 60px;">
+    <button class="btn-add" onclick="ajouterMatiere()">AJOUTER</button>
+</div>
+
+<div id="list"></div>
+
+<div class="footer-results">
+    <div class="res-item">
+        <span class="label">Moyenne /20</span>
+        <span id="moy-20" class="val val-moy">0.00</span>
+    </div>
+    <div class="res-item" style="border-left: 1px solid #334155; padding-left: 20px;">
+        <span class="label">MGP (4.0)</span>
+        <span id="mgp-val" class="val">0.00</span>
+    </div>
+</div>
+
+<script type="text/javascript" src="./js/script.js">
+    
+</script>
+
+</body>
+</html>
